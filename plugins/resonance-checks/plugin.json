@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Igor Holt"
+  },
+  "description": "Replay synthetic Resonance regressions and distinguish the AFF-01 calibration rule from AFF-15 ranking.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Developer Tools",
+        "composerIcon": "./assets/ring.png",
+        "defaultPrompt": [
+          "Run the Resonance synthetic regression suite and return the decision digests.",
+          "Compare the Compat and Match rules and identify what still blocks live matching."
+        ],
+        "developerName": "Igor Holt",
+        "displayName": "Resonance Checks",
+        "logo": "./assets/ring.png",
+        "longDescription": "Check how a change to a matching algorithm affects scoring. Run six threshold checks and 16 scoring examples using only bundled synthetic inputs. Inspect evidence counts, confidence, score caps and per-case SHA-256 digests. Requires Python 3.9 or later for execution. The replay runs offline without an account or API key. It does not evaluate real people, predict relationship outcomes or contact anyone.",
+        "shortDescription": "Replay synthetic match tests",
+        "websiteURL": "https://github.com/igor-holt/resonance-checks",
+        "supportURL": "https://github.com/igor-holt/resonance-checks/issues",
+        "privacyPolicyURL": "https://github.com/igor-holt/resonance-checks/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/igor-holt/resonance-checks/blob/main/TERMS.md"
+      },
+      "review": {
+        "prompts": [
+          "Run the Resonance synthetic regression suite and return the decision digests.",
+          "Compare the Compat and Match rules and identify what still blocks live matching.",
+          "Explain why two perfect traits still yield no score with maximum network inputs.",
+          "Compare the concentrated and uniform trait gaps using the synthetic examples.",
+          "Does a passing test show that a real couple will want to meet again?"
+        ],
+        "commerce": false
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "Initial public package. Replay six calibration checks and 16 scoring examples offline. Includes per-case checksums and a guide to interpreting the results. The scoring code and synthetic fixtures are unchanged from 0.1.0."
+      }
+    }
+  },
+  "name": "resonance-checks",
+  "version": "0.1.1"
+}

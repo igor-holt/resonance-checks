@@ -1,0 +1,559 @@
+[
+  {
+    "id": "canonical-c24",
+    "pairs": [
+      [
+        5,
+        0,
+        false
+      ],
+      [
+        5,
+        0,
+        false
+      ],
+      [
+        5,
+        0,
+        false
+      ],
+      [
+        5,
+        0,
+        false
+      ],
+      [
+        5,
+        0,
+        false
+      ]
+    ],
+    "tie": 50,
+    "diffusion": 80,
+    "confidence": [
+      0.24,
+      0.3
+    ],
+    "expected": {
+      "E": 5,
+      "score": 58.6,
+      "status": "scored",
+      "cap": 15,
+      "label": null
+    }
+  },
+  {
+    "id": "canonical-c05",
+    "pairs": [
+      [
+        5,
+        0,
+        false
+      ],
+      [
+        5,
+        0,
+        false
+      ],
+      [
+        5,
+        0,
+        false
+      ],
+      [
+        5,
+        0,
+        false
+      ],
+      [
+        5,
+        0,
+        false
+      ]
+    ],
+    "tie": 50,
+    "diffusion": 80,
+    "confidence": [
+      0.05,
+      0.11
+    ],
+    "expected": {
+      "E": 5,
+      "score": 51.8,
+      "status": "scored_low_confidence",
+      "cap": 15,
+      "label": null
+    }
+  },
+  {
+    "id": "canonical-c40",
+    "pairs": [
+      [
+        5,
+        0,
+        false
+      ],
+      [
+        5,
+        0,
+        false
+      ],
+      [
+        5,
+        0,
+        false
+      ],
+      [
+        5,
+        0,
+        false
+      ],
+      [
+        5,
+        0,
+        false
+      ]
+    ],
+    "tie": 50,
+    "diffusion": 80,
+    "confidence": [
+      0.4,
+      0.46
+    ],
+    "expected": {
+      "E": 5,
+      "score": 64.4,
+      "status": "scored",
+      "cap": 15,
+      "label": null
+    }
+  },
+  {
+    "id": "zero-traits-max-lift",
+    "pairs": [],
+    "tie": 100,
+    "diffusion": 100,
+    "confidence": [
+      0.4,
+      0.46
+    ],
+    "expected": {
+      "E": 0,
+      "score": null,
+      "status": "insufficient_data",
+      "cap": null,
+      "label": null
+    }
+  },
+  {
+    "id": "one-perfect-trait-max-lift",
+    "pairs": [
+      [
+        0,
+        0,
+        false
+      ]
+    ],
+    "tie": 100,
+    "diffusion": 100,
+    "confidence": [
+      0.4,
+      0.46
+    ],
+    "expected": {
+      "E": 1,
+      "score": null,
+      "status": "insufficient_trait_evidence",
+      "cap": null,
+      "label": null
+    }
+  },
+  {
+    "id": "two-perfect-traits-max-lift",
+    "pairs": [
+      [
+        0,
+        0,
+        false
+      ],
+      [
+        0,
+        0,
+        false
+      ]
+    ],
+    "tie": 100,
+    "diffusion": 100,
+    "confidence": [
+      0.4,
+      0.46
+    ],
+    "expected": {
+      "E": 2,
+      "score": null,
+      "status": "insufficient_trait_evidence",
+      "cap": null,
+      "label": null
+    }
+  },
+  {
+    "id": "rms-concentrated-gap",
+    "pairs": [
+      [
+        100,
+        0,
+        false
+      ],
+      [
+        0,
+        0,
+        false
+      ],
+      [
+        0,
+        0,
+        false
+      ],
+      [
+        0,
+        0,
+        false
+      ],
+      [
+        0,
+        0,
+        false
+      ]
+    ],
+    "tie": 50,
+    "diffusion": 50,
+    "confidence": [
+      1,
+      1
+    ],
+    "expected": {
+      "E": 5,
+      "score": 53.7,
+      "status": "scored",
+      "cap": 15,
+      "label": null
+    }
+  },
+  {
+    "id": "rms-uniform-same-mean",
+    "pairs": [
+      [
+        20,
+        0,
+        false
+      ],
+      [
+        20,
+        0,
+        false
+      ],
+      [
+        20,
+        0,
+        false
+      ],
+      [
+        20,
+        0,
+        false
+      ],
+      [
+        20,
+        0,
+        false
+      ]
+    ],
+    "tie": 50,
+    "diffusion": 50,
+    "confidence": [
+      1,
+      1
+    ],
+    "expected": {
+      "E": 5,
+      "score": 71,
+      "status": "scored",
+      "cap": 15,
+      "label": null
+    }
+  },
+  {
+    "id": "three-traits-positive-cap",
+    "pairs": [
+      [
+        0,
+        0,
+        false
+      ],
+      [
+        0,
+        0,
+        false
+      ],
+      [
+        0,
+        0,
+        false
+      ]
+    ],
+    "tie": 100,
+    "diffusion": 100,
+    "confidence": [
+      1,
+      1
+    ],
+    "expected": {
+      "E": 3,
+      "score": 94,
+      "status": "scored",
+      "cap": 9,
+      "label": null
+    }
+  },
+  {
+    "id": "four-traits-positive-cap",
+    "pairs": [
+      [
+        0,
+        0,
+        false
+      ],
+      [
+        0,
+        0,
+        false
+      ],
+      [
+        0,
+        0,
+        false
+      ],
+      [
+        0,
+        0,
+        false
+      ]
+    ],
+    "tie": 100,
+    "diffusion": 100,
+    "confidence": [
+      1,
+      1
+    ],
+    "expected": {
+      "E": 4,
+      "score": 97,
+      "status": "scored",
+      "cap": 12,
+      "label": null
+    }
+  },
+  {
+    "id": "five-traits-no-cap-reduction",
+    "pairs": [
+      [
+        0,
+        0,
+        false
+      ],
+      [
+        0,
+        0,
+        false
+      ],
+      [
+        0,
+        0,
+        false
+      ],
+      [
+        0,
+        0,
+        false
+      ],
+      [
+        0,
+        0,
+        false
+      ]
+    ],
+    "tie": 100,
+    "diffusion": 100,
+    "confidence": [
+      1,
+      1
+    ],
+    "expected": {
+      "E": 5,
+      "score": 100,
+      "status": "scored",
+      "cap": 15,
+      "label": null
+    }
+  },
+  {
+    "id": "three-traits-negative-cap",
+    "pairs": [
+      [
+        50,
+        0,
+        false
+      ],
+      [
+        50,
+        0,
+        false
+      ],
+      [
+        50,
+        0,
+        false
+      ]
+    ],
+    "tie": 0,
+    "diffusion": 0,
+    "confidence": [
+      1,
+      1
+    ],
+    "expected": {
+      "E": 3,
+      "score": 41,
+      "status": "scored",
+      "cap": 9,
+      "label": null
+    }
+  },
+  {
+    "id": "neutral-invariance-low-confidence",
+    "pairs": [
+      [
+        50,
+        0,
+        false
+      ],
+      [
+        50,
+        0,
+        false
+      ],
+      [
+        50,
+        0,
+        false
+      ]
+    ],
+    "tie": 50,
+    "diffusion": 50,
+    "confidence": [
+      0.05,
+      0.11
+    ],
+    "expected": {
+      "E": 3,
+      "score": 50,
+      "status": "scored_low_confidence",
+      "cap": 9,
+      "label": null
+    }
+  },
+  {
+    "id": "below-neutral-shrink",
+    "pairs": [
+      [
+        100,
+        0,
+        false
+      ],
+      [
+        100,
+        0,
+        false
+      ],
+      [
+        100,
+        0,
+        false
+      ],
+      [
+        100,
+        0,
+        false
+      ],
+      [
+        100,
+        0,
+        false
+      ]
+    ],
+    "tie": 50,
+    "diffusion": 50,
+    "confidence": [
+      0.4,
+      0.46
+    ],
+    "expected": {
+      "E": 5,
+      "score": 36,
+      "status": "scored",
+      "cap": 15,
+      "label": null
+    }
+  },
+  {
+    "id": "midpoint-placeholder-only",
+    "pairs": [
+      [
+        50,
+        50,
+        true
+      ]
+    ],
+    "tie": 50,
+    "diffusion": 80,
+    "confidence": [
+      0.24,
+      0.3
+    ],
+    "expected": {
+      "E": 0,
+      "score": null,
+      "status": "insufficient_data",
+      "cap": null,
+      "label": null
+    }
+  },
+  {
+    "id": "midpoint-placeholder-plus-real",
+    "pairs": [
+      [
+        50,
+        50,
+        true
+      ],
+      [
+        80,
+        20,
+        false
+      ]
+    ],
+    "tie": 50,
+    "diffusion": 80,
+    "confidence": [
+      1,
+      1
+    ],
+    "expected": {
+      "E": 1,
+      "score": null,
+      "status": "insufficient_trait_evidence",
+      "cap": null,
+      "label": null
+    }
+  }
+]
